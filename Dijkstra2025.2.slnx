@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Dijkstra2025.2.vcxproj" Id="1d71f716-3904-427c-be0e-282fc85cff88" />
+</Solution>

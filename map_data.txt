@@ -1,0 +1,55 @@
+# Dijkstra Map Data
+VERTICES
+Cong_Chinh_B1
+Cong_Tay_B5
+Nha_C1
+Nha_C2
+Nha_C3
+Nha_C4
+Nha_C5
+Nha_C7
+Nha_C9
+Nha_C10
+Nha_D3
+Nha_D6
+Nha_D9
+Thu_Vien
+Nha_T
+Nha_TC
+Nha_BachKhoa
+Nha_DieuHanh
+CanTin_A1
+San_TheDuc
+KTX_A3
+KTX_A11
+EDGES
+Cong_Chinh_B1 Nha_DieuHanh 140
+Cong_Chinh_B1 Nha_BachKhoa 200
+Nha_C1 Nha_C2 90
+Nha_C1 Nha_C3 110
+Nha_C1 Thu_Vien 150
+Nha_C2 Nha_C3 60
+Nha_C3 Nha_C4 70
+Nha_C3 Nha_C5 120
+Nha_C4 Nha_C5 80
+Nha_C5 Nha_C7 100
+Nha_C5 Nha_D3 130
+Nha_C7 Nha_C9 110
+Nha_C9 Nha_C10 80
+Nha_C9 Nha_D6 120
+Nha_C10 Nha_D6 100
+Nha_D3 Nha_T 110
+Nha_D6 Nha_D9 90
+Nha_D9 KTX_A3 160
+Nha_T Nha_TC 75
+Nha_T CanTin_A1 80
+Nha_TC Thu_Vien 100
+Thu_Vien Nha_DieuHanh 130
+Thu_Vien Nha_BachKhoa 110
+Nha_BachKhoa Nha_DieuHanh 60
+CanTin_A1 San_TheDuc 120
+CanTin_A1 KTX_A3 150
+San_TheDuc Cong_Tay_B5 200
+San_TheDuc KTX_A11 180
+KTX_A3 KTX_A11 140
+KTX_A11 Cong_Tay_B5 160
